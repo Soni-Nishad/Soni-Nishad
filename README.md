@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Soni Nishad 👋
 
-<!--
-**Soni-Nishad/Soni-Nishad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Frontend Developer who enjoys building clean, responsive, and user-friendly websites. I like turning ideas and designs into real web applications and continuously improving my skills by working on real projects.
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 Working as a Frontend Developer at Renutech Pvt. Ltd.
+- 🌱 Currently learning React.js and improving my frontend development skills.
+- 🎯 Interested in modern UI development and responsive web design.
+- 📍 Based in Delhi, India.
+
+## 🛠️ Technologies I Work With
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- React.js
+- Laravel Blade
+- PHP
+- MySQL
+- Git & GitHub
+
+## 🚀 Projects
+
+- 📚 Ebook Management System
+- 🏥 Hospital Management System
+- 🌍 GoTrips
+- 🏢 Haworth
+
+## 📫 Let's Connect
+
+- LinkedIn: www.linkedin.com/in/soni-nishad-78500a229
+- Email: sonisnishad@gmail.com
