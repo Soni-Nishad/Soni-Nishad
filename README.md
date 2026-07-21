@@ -1,34 +1,71 @@
-# Hi, I'm Soni Nishad 👋
+# Hi 👋, I'm Soni Nishad
 
-I'm a Frontend Developer who enjoys building clean, responsive, and user-friendly websites. I like turning ideas and designs into real web applications and continuously improving my skills by working on real projects.
+### Frontend Developer | HTML • CSS • JavaScript • Bootstrap • React.js • Laravel
+
+I'm a Frontend Developer passionate about creating responsive, user-friendly, and visually appealing web applications. I enjoy transforming UI/UX designs into clean, efficient, and production-ready websites while continuously improving my skills and exploring modern web technologies.
+
+---
 
 ## 👩‍💻 About Me
 
-- 💼 Working as a Frontend Developer at Renutech Pvt. Ltd.
-- 🌱 Currently learning React.js and improving my frontend development skills.
-- 🎯 Interested in modern UI development and responsive web design.
+- 💼 Frontend Developer at **Renutech Pvt. Ltd.**
+- 🌱 Currently learning **React.js** and advanced frontend development.
+- 🎯 Passionate about responsive web design, UI development, and performance optimization.
 - 📍 Based in Delhi, India.
 
-## 🛠️ Technologies I Work With
+---
 
+## 🛠️ Tech Stack
+
+**Frontend**
 - HTML5
 - CSS3
-- JavaScript
-- Bootstrap
+- JavaScript (ES6+)
+- Bootstrap 5
 - React.js
 - Laravel Blade
+
+**Backend**
 - PHP
+- Laravel
+
+**Database**
 - MySQL
-- Git & GitHub
 
-## 🚀 Projects
+**Tools**
+- Git
+- GitHub
+- VS Code
 
-- 📚 Ebook Management System
-- 🏥 Hospital Management System
+---
+
+## 🚀 Professional Projects
+
+I have contributed to the frontend design and development of several live client projects, including:
+
 - 🌍 GoTrips
+- 🎓 MISB
 - 🏢 Haworth
+- 💼 IQS
+- 🍽️ Selenium Kitchen
+- 🎨 StudioAird
+- 🚀 NeoTech
 
-## 📫 Let's Connect
+> **Note:** These are professional client projects. Due to confidentiality and company policies, the source code is not publicly available on this GitHub profile.
 
-- LinkedIn: www.linkedin.com/in/soni-nishad-78500a229
-- Email: sonisnishad@gmail.com
+---
+
+## 📚 Personal Projects
+
+- 📖 Ebook Management System
+- 🏥 Hospital Management System
+
+---
+
+## 📫 Connect with Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/soni-nishad-78500a229/
+- 📧 Email: sonisnishad@gmail.com
+- 💻 GitHub: https://github.com/Soni-Nishad
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
